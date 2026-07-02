@@ -1,0 +1,436 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================
+   ROOT VARIABLES
+========================== */
+
+:root{
+    --bg:#141D2F;
+    --surface:#1E2A47;
+
+    --primary:#FFFFFF;
+    --secondary:#8E9AAE;
+
+    --accent:#0079FF;
+
+    --border:#2d3a5a;
+
+    --shadow:0 12px 25px rgba(0,0,0,.35);
+
+    --radius:16px;
+}
+
+
+/* ==========================
+   GLOBAL RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Space Grotesk",sans-serif;
+
+    background:var(--bg);
+
+    color:var(--primary);
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:40px 20px;
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    width:100%;
+    max-width:900px;
+
+    margin-bottom:30px;
+}
+
+.head-name{
+    font-size:2rem;
+    font-weight:700;
+}
+
+
+/* ==========================
+   MAIN
+========================== */
+
+main{
+    width:100%;
+    max-width:900px;
+}
+
+
+/* ==========================
+   SEARCH BAR
+========================== */
+
+.search-box{
+
+    background:var(--surface);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:25px;
+}
+
+#search-input{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:1rem;
+}
+
+#search-input::placeholder{
+
+    color:var(--secondary);
+}
+
+#search-btn{
+
+    border:none;
+
+    background:var(--accent);
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#search-btn:hover{
+
+    transform:translateY(-2px);
+
+    opacity:.9;
+}
+
+
+/* ==========================
+   LOADING
+========================== */
+
+#loading{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    color:var(--secondary);
+
+    font-size:1rem;
+}
+
+
+/* ==========================
+   PROFILE CARD
+========================== */
+
+.profile-details{
+
+    background:var(--surface);
+
+    padding:30px;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:35px;
+}
+
+
+/* ==========================
+   PROFILE TOP
+========================== */
+
+#profile-info{
+
+    display:flex;
+
+    gap:25px;
+
+    align-items:flex-start;
+
+    margin-bottom:30px;
+}
+
+
+#profile-info img{
+
+    width:130px;
+
+    height:130px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid var(--accent);
+}
+
+#profile-cont{
+
+    flex:1;
+}
+
+.name{
+
+    font-size:1.8rem;
+
+    font-weight:700;
+}
+
+.user-name{
+
+    color:var(--accent);
+
+    margin:6px 0 14px;
+}
+
+.user-bio{
+
+    color:var(--secondary);
+
+    line-height:1.7;
+}
+
+
+/* ==========================
+   STATUS CARD
+========================== */
+
+#status-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    background:var(--bg);
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin-bottom:30px;
+}
+
+#status-info span{
+
+    font-weight:600;
+}
+
+
+/* ==========================
+   PERSONAL INFO
+========================== */
+
+#personal-info{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+}
+
+#personal-info p{
+
+    color:var(--secondary);
+
+    word-break:break-word;
+}
+
+
+/* ==========================
+   TOP REPOSITORIES
+========================== */
+
+.top-repos h2{
+
+    margin-bottom:20px;
+}
+
+
+#repos{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+}
+
+
+/* ==========================
+   REPOSITORY CARD
+========================== */
+
+.repo-card{
+
+    background:var(--surface);
+
+    padding:20px;
+
+    border-radius:14px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+}
+
+.repo-card:hover{
+
+    transform:translateY(-5px);
+}
+
+
+.repo-name{
+
+    font-size:1.1rem;
+
+    margin-bottom:12px;
+}
+
+.repo-desc{
+
+    color:var(--secondary);
+
+    line-height:1.6;
+
+    min-height:55px;
+
+    margin-bottom:18px;
+}
+
+.repo-status{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:.95rem;
+
+    color:var(--secondary);
+}
+
+.language{
+
+    color:var(--accent);
+
+    font-weight:600;
+}
+
+.not-found{
+    background: var(--surface);
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.not-found h2{
+    color: #ff6b6b;
+    margin-bottom: 10px;
+}
+
+.not-found p{
+    color: var(--secondary);
+}
+
+
+/* ==========================
+   HIDDEN
+========================== */
+
+.hidden{
+
+    display:none;
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:700px){
+
+    #profile-info{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        text-align:center;
+    }
+
+    #status-info{
+
+        flex-direction:column;
+
+        gap:18px;
+
+        text-align:center;
+    }
+
+    #personal-info{
+
+        grid-template-columns:1fr;
+    }
+
+    .search-box{
+
+        flex-direction:column;
+    }
+
+    #search-btn{
+
+        width:100%;
+    }
+
+}

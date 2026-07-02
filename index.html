@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Github Profile Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <h1 class="head-name">Github Finder</h1>
+  </header>
+
+  <main>
+    <div id="search-box" class="search-box">
+      <input type="text" placeholder="Search Github username..." id="search-input">
+      
+      <button id="search-btn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+
+    <p id="loading"></p>
+
+    <section id="profile-details" class="profile-details">
+      
+    </section>
+
+    <section class="top-repos">
+      <h2>Top Repositories</h2>
+      <div id="repos"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
